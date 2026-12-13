@@ -23,6 +23,8 @@ public class PersonalisedNotificationsTokenStore {
         }
     }
     
+    public init() {}
+    
     public func getPersonalisedPreferences(user: String) async throws -> [PreferencesBody.PreferenceItem] {
         return try await appwrite.executeFunction(functionId,
                                                   path: "/\(user)/personalised-notifications")
