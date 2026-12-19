@@ -20,6 +20,11 @@ public class PersonalisedNotificationsTokenStore {
         public struct PreferenceItem: Codable {
             public let key: String
             public let value: Bool
+            
+            public init(key: String, value: Bool) {
+                self.key = key
+                self.value = value
+            }
         }
         
         public init(latitude: Double, longitude: Double, tz: String, preferences: [PreferenceItem]) {
