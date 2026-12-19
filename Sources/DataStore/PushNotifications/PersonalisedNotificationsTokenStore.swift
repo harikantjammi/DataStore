@@ -21,6 +21,13 @@ public class PersonalisedNotificationsTokenStore {
             public let key: String
             public let value: Bool
         }
+        
+        public init(latitude: Double, longitude: Double, tz: String, preferences: [PreferenceItem]) {
+            self.latitude = latitude
+            self.longitude = longitude
+            self.tz = tz
+            self.preferences = preferences
+        }
     }
     
     public init() {}
